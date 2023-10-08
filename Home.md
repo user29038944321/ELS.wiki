@@ -1,4 +1,4 @@
-Welcome to the ELS wiki!<!DOCTYPE html>
+## ## # ### ## Welcome to the ELS wiki!<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -16,7 +16,7 @@ Welcome to the ELS wiki!<!DOCTYPE html>
             text-align: center;
         }
         h1 {
-            color: #fff;
+            color: #fff;00000
         }
         .container {
             max-width: 800px;
